@@ -1,0 +1,24 @@
+:root { color-scheme: light dark; --bg: #f3f4f2; --card: #fff; --text: #1c211e; --sub: #56605a; --line: #d5dad6; --main: #1f5c45; --on-main: #fff; --danger: #a3281f; }
+@media (prefers-color-scheme: dark) { :root { --bg: #151917; --card: #202623; --text: #eef1ef; --sub: #a9b3ad; --line: #38413c; --main: #8fd0b2; --on-main: #10241b; --danger: #ff9d92; } }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, sans-serif; }
+header { padding: calc(12px + env(safe-area-inset-top)) 16px 8px; }
+h1 { margin: 0; font-size: 18px; }
+h2 { margin: 0 0 4px; font-size: 17px; }
+p { margin: 0 0 8px; }
+#run-state { color: var(--sub); margin: 0; }
+main { flex: 1; padding: 8px 16px 24px; }
+#pulls { margin-top: 12px; }
+article, #pair { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+article:target, article.focused { border: 2px solid var(--main); }
+.sub { color: var(--sub); font-size: 14px; overflow-wrap: anywhere; }
+#message { border: 1px solid var(--line); border-left: 4px solid var(--danger); border-radius: 8px; background: var(--card); padding: 12px; }
+label { display: block; font-weight: 600; }
+input { width: 100%; min-height: 48px; margin: 4px 0 12px; padding: 8px 12px; border: 1px solid var(--sub); border-radius: 8px; background: var(--bg); color: inherit; font: 600 20px/1.4 ui-monospace, monospace; letter-spacing: .08em; }
+button, .link { display: block; width: 100%; min-height: 48px; margin-top: 8px; padding: 10px 16px; border: 1px solid var(--sub); border-radius: 10px; background: var(--card); color: var(--text); font: inherit; font-weight: 600; text-align: center; text-decoration: none; }
+button:disabled { opacity: .55; }
+.primary { background: var(--main); border-color: var(--main); color: var(--on-main); }
+.danger { border-color: var(--danger); color: var(--danger); }
+:focus-visible { outline: 3px solid var(--main); outline-offset: 2px; }
+footer { position: sticky; bottom: 0; padding: 4px 16px calc(12px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); }
